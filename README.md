@@ -10,6 +10,10 @@ Get it from https://download-manager.fileion.com (once it is live), or from the 
 
 Requires Windows 10 (version 1809) or later.
 
+## Browser extension
+
+Firefox: [Fileion Download Manager on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fileion-download-manager/). The app also works without the extension.
+
 ## Known limits
 
 - The `x64` zip has not been tested on x64 hardware yet.
