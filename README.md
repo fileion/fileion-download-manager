@@ -14,12 +14,15 @@ Requires Windows 10 (version 1809) or later.
 
 Firefox: [Fileion Download Manager on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fileion-download-manager/).
 
-Chrome: [Fileion Download Manager on the Chrome Web Store](https://chromewebstore.google.com/detail/fileion-download-manager/mhieidfncjbbodpkfgpgnjabcbgnaenj). The app also works without the extension.
+Chrome: [Fileion Download Manager on the Chrome Web Store](https://chromewebstore.google.com/detail/fileion-download-manager/mhieidfncjbbodpkfgpgnjabcbgnaenj).
+
+Edge: [Fileion Download Manager on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kjnkjochkihbfioiaefgpfihmbocoeon).
+
+The app also works without the extension.
 
 ## Known limits
 
 - The `x64` zip has not been tested on x64 hardware yet.
-- The Edge extension is not live yet; Firefox and Chrome work today.
 - High-contrast themes and very narrow windows have not been checked.
 
 ## Report a bug
